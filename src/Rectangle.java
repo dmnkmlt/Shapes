@@ -1,13 +1,12 @@
 import java.util.Scanner;
 
-public class Rectangle {
+public class Rectangle extends Shape{
 
-    private String name;
     private double sideA;
     private double sideB;
 
     public Rectangle(String name, double sideA, double sideB) {
-        this.name = name;
+        super(name);
         this.sideA = sideA;
         this.sideB = sideB;
     }
@@ -32,17 +31,14 @@ public class Rectangle {
 
     }
 
+    @Override
     public double getArea() {
-
         return this.sideA * this.sideB;
     }
 
+    @Override
     public double getCircumference() {
         return (this.sideA + this.sideB) * 2;
-    }
-
-    public String getName() {
-        return this.name;
     }
 
     public double getSideA() {
@@ -58,7 +54,8 @@ public class Rectangle {
         this.sideB = sideB;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    @Override
+    public String toString(){
+        return super.getName().concat(" is a rectangle");
     }
 }

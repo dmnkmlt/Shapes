@@ -1,14 +1,13 @@
 import java.util.Scanner;
 
-public class Triangle {
+public class Triangle extends Shape {
 
-    private String name;
     private double sideA;
     private double sideB;
     private double sideC;
 
     public Triangle(String name, double sideA, double sideB, double sideC) {
-        this.name = name;
+        super(name);
         this.sideA = sideA;
         this.sideB = sideB;
         this.sideC = sideC;
@@ -38,6 +37,7 @@ public class Triangle {
 
     }
 
+    @Override
     public double getArea() {
 
         double circumference = this.getCircumference();
@@ -49,12 +49,9 @@ public class Triangle {
         return Math.sqrt( circumference * partA * partB * partC );
     }
 
+    @Override
     public double getCircumference() {
         return (this.sideA + this.sideB + this.sideC);
-    }
-
-    public String getName() {
-        return this.name;
     }
 
     public double getSideA() {
@@ -75,7 +72,8 @@ public class Triangle {
         this.sideC = sideC;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    @Override
+    public String toString(){
+        return super.getName().concat(" is a triangle");
     }
 }

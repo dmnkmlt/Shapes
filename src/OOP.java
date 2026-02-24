@@ -7,14 +7,19 @@ public class OOP {
 
         System.out.println(circle.getArea() + " " + circle.getCircumference());
 
+        System.out.println(circle);
 
         Triangle triangle = Triangle.createTriangle();
 
         System.out.println(triangle.getArea() + " " + triangle.getCircumference());
 
+        System.out.println(triangle);
+
 
         Rectangle rectangle = Rectangle.createRectangle();
 
         System.out.println(rectangle.getArea() + " " + rectangle.getCircumference());
+
+        System.out.println(rectangle);
     }
 }

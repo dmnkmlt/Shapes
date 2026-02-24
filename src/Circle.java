@@ -1,12 +1,11 @@
 import java.util.Scanner;
 
-public class Circle {
+public class Circle extends Shape{
 
-    private String name;
-    private double radius;
+    double radius;
 
     public Circle(String name, double radius) {
-        this.name = name;
+        super(name);
         this.radius = radius;
     }
 
@@ -25,16 +24,14 @@ public class Circle {
 
     }
 
+    @Override
     public double getArea() {
         return this.radius * this.radius * Math.PI;
     }
 
+    @Override
     public double getCircumference() {
         return 2 * this.radius * Math.PI;
-    }
-
-    public String getName() {
-        return this.name;
     }
 
     public double getRadius() {
@@ -45,7 +42,8 @@ public class Circle {
         this.radius = radius;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    @Override
+    public String toString(){
+        return super.getName().concat(" is a circle");
     }
 }
